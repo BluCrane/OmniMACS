@@ -67,14 +67,14 @@ permalink: /privacy-policy/
             <div class="mb-5">
                 <h2 class="h4 fw-bold mb-3" style="color: var(--brand-dark);">Access to Personal Information</h2>
                 <p class="text-muted lh-lg mb-0">
-                    You may access your personal information that we hold by sending an email to <a href="mailto:info@omnimacs.co.za" class="fw-semibold text-decoration-none" style="color: var(--brand-dark);">info@omnimacs.co.za</a>.
+                    You may access your personal information that we hold by sending an email to info@omnimacs.co.za.
                 </p>
             </div>
 
             <div class="mb-0">
                 <h2 class="h4 fw-bold mb-3" style="color: var(--brand-dark);">Correction of Personal Information</h2>
                 <p class="text-muted lh-lg mb-0">
-                    By sending an email to <a href="mailto:info@omnimacs.co.za" class="fw-semibold text-decoration-none" style="color: var(--brand-dark);">info@omnimacs.co.za</a> you can correct your personal information if necessary.
+                    By sending an email to info@omnimacs.co.za you can correct your personal information if necessary.
                 </p>
             </div>
 
