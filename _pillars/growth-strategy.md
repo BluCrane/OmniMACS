@@ -80,8 +80,8 @@ card_summary: We define your business model canvas, architect demand-generation 
 </div>
 <div class="col-md-4">
 <div class="step-number">2</div>
-<h4 class="fw-bold">Build & Deploy</h4>
-<p class="text-muted">Rapid execution of your strategy, from pitch decks to monetisation models.</p>
+<h4 class="fw-bold">Design & Deliver</h4>
+<p class="text-muted">We craft your core strategic assets, from GTM positioning to liquidity flywheels.</p>
 </div>
 <div class="col-md-4">
 <div class="step-number">3</div>
