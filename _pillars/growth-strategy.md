@@ -53,7 +53,7 @@ card_summary: We define your business model canvas, architect demand-generation 
 
 <div class="row module-row align-items-center mb-5">
 <div class="col-md-6 mb-4 mb-md-0">
-<img src="https://placehold.co/600x400/ffa07a/2c3e50?text=Marketplace+Strategy" alt="Marketplace Strategy" class="img-fluid rounded shadow-sm">
+<img src="{{ '/images/liquidity flywheel.png' | relative_url }}" alt="Marketplace Strategy" class="img-fluid rounded shadow-sm zoomable">
 </div>
 <div class="col-md-6 px-lg-5">
 <h3 class="fw-bold">Marketplace & Platform Strategy</h3>
