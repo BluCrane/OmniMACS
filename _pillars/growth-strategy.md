@@ -23,7 +23,7 @@ card_summary: We define your business model canvas, architect demand-generation 
 <h2 class="text-center fw-bold mb-5">Strategy Modules</h2>
 <div class="row module-row align-items-center mb-5">
 <div class="col-md-6 mb-4 mb-md-0">
-<img src="{{ '/images/bmc.jpg' | relative_url }}" alt="Brand Positioning" class="img-fluid rounded shadow-sm">
+<img src="{{ '/images/bmc.jpg' | relative_url }}" alt="Brand Positioning" class="img-fluid rounded shadow-sm zoomable">
 </div>
 <div class="col-md-6 px-lg-5">
 <h3 class="fw-bold">Brand & Go-to-Market Positioning</h3>
