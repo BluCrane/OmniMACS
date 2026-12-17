@@ -32,7 +32,7 @@ Tech agencies build brilliant software, but their own marketing stack is often a
 <h3 class="fw-bold">Web & Footprint Development</h3>
 <p class="text-muted">Audit and deploy fast, high-converting websites tailored for SEO and Generative Engine Optimisation (GEO).</p>
 <ul class="list-unstyled text-muted mt-3">
-<li><i class="fa-solid fa-check text-primary me-2" style="color: var(--brand-primary)"></i> Custom WordPress / Static Sites</li>
+<li><i class="fa-solid fa-check text-primary me-2" style="color: var(--brand-primary)"></i> Custom CMS / Static Sites</li>
 <li><i class="fa-solid fa-check text-primary me-2" style="color: var(--brand-primary)"></i> Brand Consistency</li>
 <li><i class="fa-solid fa-check text-primary me-2" style="color: var(--brand-primary)"></i> SEO / GEO Visibility</li>
 </ul>
