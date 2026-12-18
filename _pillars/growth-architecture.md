@@ -29,11 +29,13 @@ Tech agencies build brilliant software, but their own marketing stack is often a
 <img src="https://placehold.co/600x400/dcdcdc/2c3e50?text=Web+Development" alt="Web Development" class="img-fluid rounded shadow-sm">
 </div>
 <div class="col-md-6 px-lg-5">
-<h3 class="fw-bold">Web & Footprint Development</h3>
-<p class="text-muted">Audit and deploy fast, high-converting websites tailored for SEO and Generative Engine Optimisation (GEO).</p>
+<h3 class="fw-bold">Web &amp; Footprint Development</h3>
+<p class="text-muted">We map your digital footprint around the buyer journey, aligning third-party discovery channels with fast, conversion-focused websites.</p>
 <ul class="list-unstyled text-muted mt-3">
-<li><i class="fa-solid fa-check text-primary me-2" style="color: var(--brand-primary)"></i> Custom CMS / Static Sites</li>
-<li><i class="fa-solid fa-check text-primary me-2" style="color: var(--brand-primary)"></i> Brand Consistency</li>
+<li><i class="fa-solid fa-check text-primary me-2" style="color: var(--brand-primary)"></i> Website Structure &amp; Funnel Mapping</li>
+<li><i class="fa-solid fa-check text-primary me-2" style="color: var(--brand-primary)"></i> Custom CMS &amp; Static Site Builds</li>
+<li><i class="fa-solid fa-check text-primary me-2" style="color: var(--brand-primary)"></i> Landing Page &amp; Conversion Optimisation</li>
+<li><i class="fa-solid fa-check text-primary me-2" style="color: var(--brand-primary)"></i> Third-Party Channel Selection & Setup</li>  
 <li><i class="fa-solid fa-check text-primary me-2" style="color: var(--brand-primary)"></i> SEO / GEO Visibility</li>
 </ul>
 </div>
