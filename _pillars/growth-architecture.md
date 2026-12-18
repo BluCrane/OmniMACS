@@ -3,7 +3,7 @@ layout: pillar
 title: Digital Ecosystem Architecture
 subtitle: Build a foundation that scales. Align your marketing stack with your revenue goals.
 cta_text: Discuss Your Architecture Needs
-description: We evaluate, deploy, and connect the technology you need for predictable growth.
+description: We evaluate, deploy, and connect the marketing technology you need for predictable growth.
 icon: fa-solid fa-network-wired
 card_summary: Build a foundation that scales. We evaluate, deploy, and connect the technology you need—from high-converting websites and CRM pipelines to marketing automation and remote team infrastructure.
 ---
@@ -13,7 +13,7 @@ card_summary: Build a foundation that scales. We evaluate, deploy, and connect t
 <div class="mx-auto" style="max-width: 800px;">
 <h3 class="fw-bold mb-3">The Infrastructure to Scale</h3>
 <p class="lead text-muted">
-Tech agencies build brilliant software, but their own marketing stack is often a patched-together mess holding back sales. We evaluate, deploy, and connect the technology you need for predictable growth.
+Tech companies build brilliant software, but their own marketing stack is often a patched-together mess holding back sales. We evaluate, deploy, and connect the technology you need for predictable growth.
 </p>
 </div>
 </div>
