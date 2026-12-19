@@ -26,7 +26,7 @@ Tech companies build brilliant software, but their own marketing stack is often 
 
 <div class="row module-row align-items-center mb-5">
 <div class="col-md-6 mb-4 mb-md-0">
-<img src="https://placehold.co/600x400/dcdcdc/2c3e50?text=Web+Development" alt="Web Development" class="img-fluid rounded shadow-sm">
+<img src="{{ '/images/digital footprint.png' | relative_url }}" alt="Web &amp; Footprint Development" class="img-fluid rounded shadow-sm zoomable">
 </div>
 <div class="col-md-6 px-lg-5">
 <h3 class="fw-bold">Web &amp; Footprint Development</h3>
