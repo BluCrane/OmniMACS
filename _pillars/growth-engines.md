@@ -26,7 +26,7 @@ Stop wasting budget on disjointed tactics and long-term agency retainers that do
 
 <div class="row module-row align-items-center mb-5">
 <div class="col-md-6 mb-4 mb-md-0">
-<img src="{{ '/images/b2b lead gen.jpg' | relative_url }}" alt="B2B Lead Generation" class="img-fluid rounded shadow-sm zoomable">
+<img src="{{ '/images/b2b lead gen.jpeg' | relative_url }}" alt="B2B Lead Generation" class="img-fluid rounded shadow-sm zoomable">
 </div>
 <div class="col-md-6 px-lg-5">
 <h3 class="fw-bold">B2B Lead Generation</h3>
@@ -41,7 +41,7 @@ Stop wasting budget on disjointed tactics and long-term agency retainers that do
 
 <div class="row module-row align-items-center mb-5">
 <div class="col-md-6 mb-4 mb-md-0">
-<img src="{{ '/images/content sprints.jpg' | relative_url }}" alt="Content & Social Sprints" class="img-fluid rounded shadow-sm zoomable">
+<img src="{{ '/images/content sprints.jpeg' | relative_url }}" alt="Content & Social Sprints" class="img-fluid rounded shadow-sm zoomable">
 </div>
 <div class="col-md-6 px-lg-5">
 <h3 class="fw-bold">Content & Social Sprints</h3>
@@ -56,7 +56,7 @@ Stop wasting budget on disjointed tactics and long-term agency retainers that do
 
 <div class="row module-row align-items-center mb-5">
 <div class="col-md-6 mb-4 mb-md-0">
-<img src="{{ '/images/paid campaigns.jpg' | relative_url }}" alt="Paid Campaigns" class="img-fluid rounded shadow-sm zoomable">
+<img src="{{ '/images/paid campaigns.jpeg' | relative_url }}" alt="Paid Campaigns" class="img-fluid rounded shadow-sm zoomable">
 </div>
 <div class="col-md-6 px-lg-5">
 <h3 class="fw-bold">Paid Campaign Sprints</h3>
