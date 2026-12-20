@@ -58,7 +58,7 @@ Tech companies build brilliant software, but their own marketing stack is often 
 
 <div class="row module-row align-items-center mb-5">
 <div class="col-md-6 mb-4 mb-md-0">
-<img src="https://placehold.co/600x400/ffa07a/2c3e50?text=Distributed+Teams" alt="Distributed Teams" class="img-fluid rounded shadow-sm">
+<img src="{{ '/images/distributed team ops.jpg' | relative_url }}" alt="Distributed Team Operations Blueprint" class="img-fluid rounded shadow-sm zoomable">
 </div>
 <div class="col-md-6 px-lg-5">
 <h3 class="fw-bold">Distributed Team Ops</h3>
