@@ -43,7 +43,7 @@ Tech companies build brilliant software, but their own marketing stack is often 
 
 <div class="row module-row align-items-center mb-5">
 <div class="col-md-6 mb-4 mb-md-0">
-<img src="https://placehold.co/600x400/b0c4de/2c3e50?text=Infrastructure+Setup" alt="Infrastructure Setup" class="img-fluid rounded shadow-sm">
+<img src="{{ '/images/lead gen infrastructure.png' | relative_url }}" alt="Marketing Infrastructure and Automation Setup" class="img-fluid rounded shadow-sm">
 </div>
 <div class="col-md-6 px-lg-5">
 <h3 class="fw-bold">Infrastructure & Automation</h3>
