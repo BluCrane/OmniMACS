@@ -247,12 +247,12 @@
     background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 320 340' fill='none'%3E%3Cg fill='%232c3e50'%3E%3Cpath d='M124 84 L138 68 L248 162 L234 178 Z M75 164 H240 V184 H75 Z M136 266 L232 164 L248 178 L152 280 Z M240 160 L320 112 V134 L250 176 Z M240 180 L320 228 V206 L250 164 Z'/%3E%3Cpolygon points='240,98 302,134 302,206 240,242 178,206 178,134'/%3E%3Crect x='98' y='42' width='64' height='64' rx='12'/%3E%3Crect x='46' y='146' width='56' height='56' rx='10'/%3E%3Crect x='114' y='244' width='60' height='60' rx='12'/%3E%3C/g%3E%3Cg fill='%23b0c4de' opacity='0.55'%3E%3Cpolygon points='240,98 302,134 240,170 178,134'/%3E%3Crect x='116' y='60' width='28' height='28' rx='5'/%3E%3Crect x='62' y='162' width='24' height='24' rx='4'/%3E%3Crect x='132' y='262' width='24' height='24' rx='5'/%3E%3C/g%3E%3C/svg%3E");
 }
   
-/* Growth Engines: Option 3 — Cropped Monumental Rocket Silhouette */
+/* Growth Engines: Option 3 — Vertical Cropped Monumental Rocket & Booster */
 .watermark-engines::after {
-    right: -24px;
-    width: 360px;
-    opacity: 0.10; /* Filled shapes read heavier than wireframes; tune between 0.06 and 0.12 */
-    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 320 340' fill='none'%3E%3Cg fill='%232c3e50'%3E%3Cpath d='M308 14 C258 42 212 92 178 158 L142 234 L200 268 L254 198 C290 144 312 86 320 30 Z'/%3E%3Cpath d='M178 158 L112 174 L96 226 L152 214 Z M254 198 L298 244 L268 296 L216 254 Z M148 238 L134 260 L182 288 L196 266 Z'/%3E%3Cpath d='M130 272 L84 334 L166 294 Z' opacity='0.75'/%3E%3C/g%3E%3Cg fill='%23b0c4de' opacity='0.6'%3E%3Cpath d='M308 14 C276 46 246 84 220 132 L256 154 C284 108 306 62 318 22 Z'/%3E%3Ccircle cx='226' cy='154' r='18'/%3E%3C/g%3E%3C/svg%3E");
+    right: 0;
+    width: 300px;
+    opacity: 0.10; /* Matches Strategy & Architecture; tune between 0.07 and 0.12 */
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 260 360' fill='none'%3E%3Cg fill='%232c3e50'%3E%3Cpath d='M246 14 C216 34 196 62 192 92 H260 V14 Z'/%3E%3Crect x='192' y='98' width='68' height='74'/%3E%3Crect x='192' y='178' width='68' height='92'/%3E%3Cpath d='M206 276 H260 V302 H194 Z'/%3E%3Cpath d='M150 116 C138 130 134 144 134 156 H166 C166 144 162 130 150 116 Z'/%3E%3Crect x='134' y='162' width='32' height='94'/%3E%3Cpath d='M134 204 L100 242 V276 L134 256 Z'/%3E%3Cpath d='M138 260 H162 L166 274 H134 Z'/%3E%3Crect x='166' y='184' width='26' height='8'/%3E%3Crect x='166' y='236' width='26' height='8'/%3E%3Cpath d='M210 306 C200 334 174 352 126 360 H174 C202 348 218 330 226 306 Z' opacity='0.8'/%3E%3Cpath d='M234 306 C230 330 218 348 198 360 H260 V306 Z' opacity='0.6'/%3E%3C/g%3E%3Cg fill='%23b0c4de' opacity='0.55'%3E%3Crect x='134' y='162' width='14' height='94'/%3E%3Crect x='192' y='98' width='22' height='74'/%3E%3Crect x='192' y='178' width='22' height='92'/%3E%3C/g%3E%3Ccircle cx='242' cy='135' r='22' fill='%23ffffff'/%3E%3C/svg%3E");
 }
   
   /* Soften watermark on smaller screens so it never crowds centred copy */
