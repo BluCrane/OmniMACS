@@ -239,10 +239,13 @@
     background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 320 340' fill='none'%3E%3Cpath fill='%232c3e50' d='M124 334 H320 V312 H124 Z M136 304 H320 V276 H146 L136 304 Z M154 268 H320 V248 H162 L154 268 Z'/%3E%3Cpath fill='%232c3e50' d='M162 248 L146 202 L176 154 L198 134 L168 130 L128 146 L108 138 L96 116 L98 96 L146 48 L188 22 L186 2 L208 16 L226 0 L240 26 L280 42 L320 76 V248 Z'/%3E%3Cpath fill='%23b0c4de' opacity='0.55' d='M188 22 L146 48 L178 58 L218 36 L240 26 L226 0 L208 16 L186 2 Z M146 202 L162 248 H248 L224 168 L146 202 Z'/%3E%3C/svg%3E");
 }
 
-  /* Architecture: Isometric Network & Node Blueprint */
-  .watermark-architecture::after {
-      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 380 320' fill='none'%3E%3Cg stroke='%23b0c4de' stroke-width='0.9' opacity='0.75'%3E%3Cpath d='M120 280 L380 130 M160 315 L380 188 M100 220 L380 58 M160 60 L380 188 M120 110 L380 260' stroke-dasharray='3 4'/%3E%3Ccircle cx='286' cy='162' r='92' stroke-dasharray='4 5'/%3E%3Ccircle cx='286' cy='162' r='134' stroke-dasharray='2 6'/%3E%3Cpath d='M186 154 L196 164 M196 154 L186 164 M281 42 L291 52 M291 42 L281 52'/%3E%3C/g%3E%3Cg stroke='%232c3e50' stroke-width='1.35' stroke-linejoin='round' stroke-linecap='round'%3E%3Cpolygon points='286,118 334,146 286,174 238,146'/%3E%3Cpath d='M238 146 V178 L286 206 L334 178 V146 M286 174 V206'/%3E%3Cpath d='M238 162 L286 190 L334 162' stroke-width='0.95'/%3E%3Cpath d='M238 146 L180 112 M238 170 L152 220 M286 118 V58 M286 206 V274 M334 146 L380 120 M334 178 L380 205'/%3E%3Cpolygon points='180,98 194,106 194,122 180,130 166,122 166,106'/%3E%3Ccircle cx='180' cy='114' r='3.5'/%3E%3Ccircle cx='144' cy='224' r='11'/%3E%3Ccircle cx='144' cy='224' r='3.5'/%3E%3Cpolygon points='286,34 300,42 300,58 286,66 272,58 272,42'/%3E%3Ccircle cx='286' cy='50' r='3.5'/%3E%3Ccircle cx='286' cy='286' r='12'/%3E%3Ccircle cx='286' cy='286' r='4'/%3E%3Cpath d='M180 130 V195 L154 218 M272 50 H212 L194 106' stroke-width='1' stroke-dasharray='4 3'/%3E%3C/g%3E%3C/svg%3E");
-  }
+/* Architecture: Option 3 — Cropped Monumental Network Hub Silhouette */
+.watermark-architecture::after {
+    right: -24px;
+    width: 360px;
+    opacity: 0.10; /* Filled shapes read heavier than wireframes; tune between 0.06 and 0.12 */
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 320 340' fill='none'%3E%3Cg fill='%232c3e50'%3E%3Cpath d='M124 84 L138 68 L248 162 L234 178 Z M75 164 H240 V184 H75 Z M136 266 L232 164 L248 178 L152 280 Z M240 160 L320 112 V134 L250 176 Z M240 180 L320 228 V206 L250 164 Z'/%3E%3Cpolygon points='240,98 302,134 302,206 240,242 178,206 178,134'/%3E%3Crect x='98' y='42' width='64' height='64' rx='12'/%3E%3Crect x='46' y='146' width='56' height='56' rx='10'/%3E%3Crect x='114' y='244' width='60' height='60' rx='12'/%3E%3C/g%3E%3Cg fill='%23b0c4de' opacity='0.55'%3E%3Cpolygon points='240,98 302,134 240,170 178,134'/%3E%3Crect x='116' y='60' width='28' height='28' rx='5'/%3E%3Crect x='62' y='162' width='24' height='24' rx='4'/%3E%3Crect x='132' y='262' width='24' height='24' rx='5'/%3E%3C/g%3E%3C/svg%3E");
+}
   
   /* Growth Engines: Technical Rocket Elevation & Trajectory Arcs */
   .watermark-engines::after {
