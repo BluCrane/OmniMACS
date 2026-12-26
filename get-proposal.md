@@ -70,7 +70,7 @@ permalink: /get-proposal/
 
 <h5 class="fw-bold mb-3">Direct Contact</h5>
 <ul class="list-unstyled text-muted">
-<li class="mb-2"><i class="fa-solid fa-envelope text-primary me-2" style="color: var(--brand-primary)"></i> info@omnimacs.co.za</li>
+<li class="mb-2"><i class="fa-solid fa-envelope text-primary me-2" style="color: var(--brand-primary)"></i> hello@omnimacs.com</li>
   <li class="mb-2"><i class="fa-solid fa-phone text-primary me-2" style="color: var(--brand-primary)"></i> +27 65 338 7468</li>
 <li><i class="fa-solid fa-location-dot text-primary me-2" style="color: var(--brand-primary)"></i> Cape Town-based, Global Focus</li>
 </ul>
