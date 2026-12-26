@@ -8,7 +8,7 @@ icon: fa-solid fa-rocket
 card_summary:  Grow revenue without the agency retainers. Spin up highly targeted, data-backed sprints for B2B lead generation, authoritative content, and paid media when you are ready to scale.
 ---
 <!-- 3. The Pain Point & Solution -->
-<section class="py-5 bg-white text-center">
+<section class="py-5 bg-white text-center pillar-watermark watermark-engines">
 <div class="container">
 <div class="mx-auto" style="max-width: 800px;">
 <h3 class="fw-bold mb-3">Execution That Drives ROI</h3>
