@@ -8,7 +8,7 @@ icon: fa-solid fa-network-wired
 card_summary: Build a foundation that scales. We evaluate, deploy, and connect the technology you need—from high-converting websites and CRM pipelines to marketing automation and remote team infrastructure.
 ---
 <!-- 3. The Pain Point & Solution -->
-<section class="py-5 bg-white text-center">
+<section class="py-5 bg-white text-center pillar-watermark watermark-architecture">
 <div class="container">
 <div class="mx-auto" style="max-width: 800px;">
 <h3 class="fw-bold mb-3">The Infrastructure to Scale</h3>
