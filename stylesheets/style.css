@@ -231,10 +231,13 @@
     z-index: 0;
 }
 
-   /* Strategy: Faceted Chess Knight Wireframe & Perspective Grid */
-   .watermark-strategy::after {
-       background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 380 320' fill='none'%3E%3Cg stroke='%23b0c4de' stroke-width='0.9' opacity='0.75'%3E%3Cpath d='M40 318 L120 250 M105 318 L175 250 M170 318 L230 250 M235 318 L285 250 M300 318 L340 250'/%3E%3Cpath d='M95 268 H380 M72 288 H380 M50 308 H380'/%3E%3Cpath d='M165 130 H245 M195 95 V170 M280 12 V318 M340 25 V318 M205 245 H380' stroke-dasharray='3 4'/%3E%3Cpath d='M178 122 L192 136 M192 122 L178 136 M218 206 L232 220 M232 206 L218 220'/%3E%3C/g%3E%3Cg stroke='%232c3e50' stroke-width='1.35' stroke-linejoin='round' stroke-linecap='round'%3E%3Cpath d='M218 310 H380 V294 H218 Z M226 294 H380 V274 H232 L226 294 Z M238 274 H380 V256 H244 L238 274 Z'/%3E%3Cpath d='M244 256 L230 218 L256 174 L276 154 L250 150 L214 164 L196 156 L186 136 L188 118 L230 74 L268 48 L266 24 L286 38 L302 18 L314 44 L348 58 L380 86 V256'/%3E%3Cpath d='M230 74 L264 84 L298 62 L314 44 M264 84 L244 114 L214 134 L188 118 M244 114 L278 118 L298 62 M278 118 L276 154 M250 150 L244 114 M214 134 L214 164 M276 154 L318 116 L348 58 M318 116 L296 184 L230 218 M296 184 L340 166 L380 126 M296 184 L320 256 M340 166 L362 256' stroke-width='1'/%3E%3Cpolygon points='242,88 260,92 252,102 238,98'/%3E%3Cpath d='M196 132 L206 128 L204 140 Z' stroke-width='1'/%3E%3Cpath d='M322 50 L334 38 M342 64 L356 50 M360 80 L376 66' stroke-width='1'/%3E%3C/g%3E%3C/svg%3E");
-   }
+/* Strategy: Option 3 — Cropped Monumental Chess Knight Silhouette */
+.watermark-strategy::after {
+    right: -24px;
+    width: 360px;
+    opacity: 0.10; /* Filled shapes read heavier than wireframes; tune between 0.06 and 0.12 */
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 320 340' fill='none'%3E%3Cpath fill='%232c3e50' d='M124 334 H320 V312 H124 Z M136 304 H320 V276 H146 L136 304 Z M154 268 H320 V248 H162 L154 268 Z'/%3E%3Cpath fill='%232c3e50' d='M162 248 L146 202 L176 154 L198 134 L168 130 L128 146 L108 138 L96 116 L98 96 L146 48 L188 22 L186 2 L208 16 L226 0 L240 26 L280 42 L320 76 V248 Z'/%3E%3Cpath fill='%23b0c4de' opacity='0.55' d='M188 22 L146 48 L178 58 L218 36 L240 26 L226 0 L208 16 L186 2 Z M146 202 L162 248 H248 L224 168 L146 202 Z'/%3E%3C/svg%3E");
+}
 
   /* Architecture: Isometric Network & Node Blueprint */
   .watermark-architecture::after {
