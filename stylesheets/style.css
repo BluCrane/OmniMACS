@@ -247,10 +247,13 @@
     background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 320 340' fill='none'%3E%3Cg fill='%232c3e50'%3E%3Cpath d='M124 84 L138 68 L248 162 L234 178 Z M75 164 H240 V184 H75 Z M136 266 L232 164 L248 178 L152 280 Z M240 160 L320 112 V134 L250 176 Z M240 180 L320 228 V206 L250 164 Z'/%3E%3Cpolygon points='240,98 302,134 302,206 240,242 178,206 178,134'/%3E%3Crect x='98' y='42' width='64' height='64' rx='12'/%3E%3Crect x='46' y='146' width='56' height='56' rx='10'/%3E%3Crect x='114' y='244' width='60' height='60' rx='12'/%3E%3C/g%3E%3Cg fill='%23b0c4de' opacity='0.55'%3E%3Cpolygon points='240,98 302,134 240,170 178,134'/%3E%3Crect x='116' y='60' width='28' height='28' rx='5'/%3E%3Crect x='62' y='162' width='24' height='24' rx='4'/%3E%3Crect x='132' y='262' width='24' height='24' rx='5'/%3E%3C/g%3E%3C/svg%3E");
 }
   
-  /* Growth Engines: Technical Rocket Elevation & Trajectory Arcs */
-  .watermark-engines::after {
-      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 380 320' fill='none'%3E%3Cg stroke='%23b0c4de' stroke-width='0.9' opacity='0.75'%3E%3Cpath d='M120 318 C155 210 215 115 340 28' stroke-dasharray='4 5'/%3E%3Cpath d='M165 318 C195 225 250 140 365 55' stroke-dasharray='2 5'/%3E%3Cpath d='M210 280 H380 M230 220 H380 M250 160 H380 M270 100 H380' stroke-dasharray='3 4'/%3E%3Cpath d='M202 154 L214 166 M214 154 L202 166 M252 62 L264 74 M264 62 L252 74'/%3E%3C/g%3E%3Cg stroke='%232c3e50' stroke-width='1.35' stroke-linejoin='round' stroke-linecap='round'%3E%3Cpath d='M336 28 C306 58 282 96 266 144 L236 218 L272 240 L316 174 C338 134 352 90 356 48 Z'/%3E%3Cpath d='M336 28 L254 229' stroke-width='0.95' stroke-dasharray='5 3'/%3E%3Cpath d='M296 86 L342 114 M266 144 L316 174 M248 188 L292 214' stroke-width='1'/%3E%3Ccircle cx='304' cy='128' r='13'/%3E%3Ccircle cx='304' cy='128' r='6' stroke-width='0.95'/%3E%3Cpath d='M266 144 L224 154 L212 192 L248 188'/%3E%3Cpath d='M316 174 L344 206 L324 242 L292 214'/%3E%3Cpath d='M238 220 L226 238 L254 256 L268 238'/%3E%3Cpath d='M224 248 L194 294 L244 260 M214 276 L176 312 L226 286' stroke-width='1.1'/%3E%3C/g%3E%3C/svg%3E");
-  }
+/* Growth Engines: Option 3 — Cropped Monumental Rocket Silhouette */
+.watermark-engines::after {
+    right: -24px;
+    width: 360px;
+    opacity: 0.10; /* Filled shapes read heavier than wireframes; tune between 0.06 and 0.12 */
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 320 340' fill='none'%3E%3Cg fill='%232c3e50'%3E%3Cpath d='M308 14 C258 42 212 92 178 158 L142 234 L200 268 L254 198 C290 144 312 86 320 30 Z'/%3E%3Cpath d='M178 158 L112 174 L96 226 L152 214 Z M254 198 L298 244 L268 296 L216 254 Z M148 238 L134 260 L182 288 L196 266 Z'/%3E%3Cpath d='M130 272 L84 334 L166 294 Z' opacity='0.75'/%3E%3C/g%3E%3Cg fill='%23b0c4de' opacity='0.6'%3E%3Cpath d='M308 14 C276 46 246 84 220 132 L256 154 C284 108 306 62 318 22 Z'/%3E%3Ccircle cx='226' cy='154' r='18'/%3E%3C/g%3E%3C/svg%3E");
+}
   
   /* Soften watermark on smaller screens so it never crowds centred copy */
   @media (max-width: 992px) {
