@@ -8,7 +8,7 @@ icon: fa-solid fa-chess-knight
 card_summary: We define your business model canvas, architect demand-generation funnels, and craft the strategic narratives required to secure funding.
 ---
 <!-- 3. The Pain Point & Solution -->
-<section class="py-5 bg-white text-center">
+<section class="py-5 bg-white text-center pillar-watermark watermark-strategy">  
 <div class="container">
 <div class="mx-auto" style="max-width: 800px;">
 <h3 class="fw-bold mb-3">The Blueprint for Scale</h3>
