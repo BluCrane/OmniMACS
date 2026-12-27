@@ -66,88 +66,57 @@ permalink: /get-proposal/
 </div>
 </div>
 
-<!-- Abstract CSS Progression Visual -->
-<div class="mt-4 pt-2">
-    <div class="position-relative py-4 px-3 rounded-3" style="background: #f8fafc; border: 1px dashed #cbd5e1; overflow: hidden;">
-        
-        <!-- Subtle architectural grid pattern -->
-        <div class="position-absolute top-0 start-0 w-100 h-100 opacity-25" style="
-            background-image: radial-gradient(#2c3e50 1px, transparent 1px);
-            background-size: 16px 16px;
-            pointer-events: none;
-            z-index: 1;">
+<!-- Minimal 3-Step Progression Visual -->
+<div class="mt-5 pt-2">
+    <div class="d-flex align-items-start justify-content-between px-2">
+
+        <!-- Step 01: Discovery Call -->
+        <div class="flex-shrink-0 text-center">
+            <div class="d-flex align-items-center justify-content-center rounded-circle border border-2 bg-white mx-auto"
+                 style="width: 42px; height: 42px; border-color: var(--brand-primary) !important;">
+                <i class="fa-solid fa-phone-volume" style="color: var(--brand-primary); font-size: 0.95rem;"></i>
+            </div>
+            <div class="fw-bold mt-2" style="font-size: 0.72rem; letter-spacing: 0.08em; color: var(--brand-dark);">01</div>
         </div>
-        
-        <div class="d-flex align-items-center justify-content-between position-relative px-2 px-md-3" style="z-index: 2;">
-            
-            <!-- Background connector line -->
-            <div class="position-absolute start-0 end-0 top-50 translate-middle-y mx-4" style="
-                height: 2px; 
-                border-top: 2px dashed #cbd5e1; 
-                z-index: 1;">
-            </div>
-            
-            <!-- Progress Fill (Active 01 -> 02 -> 03 flow) -->
-            <div class="position-absolute start-0 top-50 translate-middle-y mx-4" style="
-                height: 2px; 
-                background: linear-gradient(90deg, var(--brand-primary) 0%, var(--brand-secondary) 50%, #cbd5e1 100%); 
-                width: calc(100% - 3rem); 
-                z-index: 2;">
-            </div>
 
-            <!-- Step 1: Discovery Call -->
-            <div class="text-center position-relative" style="z-index: 3;">
-                <div class="d-flex align-items-center justify-content-center rounded-circle border border-2 shadow-sm" style="
-                    width: 42px; 
-                    height: 42px; 
-                    background: #ffffff; 
-                    border-color: var(--brand-primary) !important;">
-                    <i class="fa-solid fa-phone-volume" style="color: var(--brand-primary); font-size: 0.95rem;"></i>
-                </div>
-                <div class="fw-bold mt-2 text-uppercase" style="font-size: 0.7rem; letter-spacing: 0.1em; color: var(--brand-dark);">01</div>
-            </div>
-
-            <!-- Chevron 1 -->
-            <div class="text-muted d-none d-sm-block" style="z-index: 3; font-size: 0.75rem; opacity: 0.4;">
-                <i class="fa-solid fa-chevron-right"></i>
-            </div>
-
-            <!-- Step 2: Ecosystem Audit -->
-            <div class="text-center position-relative" style="z-index: 3;">
-                <div class="d-flex align-items-center justify-content-center rounded-circle border border-2 shadow-sm" style="
-                    width: 42px; 
-                    height: 42px; 
-                    background: #ffffff; 
-                    border-color: var(--brand-secondary) !important;">
-                    <i class="fa-solid fa-network-wired" style="color: var(--brand-secondary); font-size: 0.95rem;"></i>
-                </div>
-                <div class="fw-bold mt-2 text-uppercase" style="font-size: 0.7rem; letter-spacing: 0.1em; color: var(--brand-dark);">02</div>
-            </div>
-
-            <!-- Chevron 2 -->
-            <div class="text-muted d-none d-sm-block" style="z-index: 3; font-size: 0.75rem; opacity: 0.4;">
-                <i class="fa-solid fa-chevron-right"></i>
-            </div>
-
-            <!-- Step 3: Sprint Proposal -->
-            <div class="text-center position-relative" style="z-index: 3;">
-                <div class="d-flex align-items-center justify-content-center rounded-circle border border-2 shadow-sm" style="
-                    width: 42px; 
-                    height: 42px; 
-                    background: #ffffff; 
-                    border-color: var(--brand-dark) !important;">
-                    <i class="fa-solid fa-file-contract" style="color: var(--brand-dark); font-size: 0.95rem;"></i>
-                </div>
-                <div class="fw-bold mt-2 text-uppercase" style="font-size: 0.7rem; letter-spacing: 0.1em; color: var(--brand-dark);">03</div>
-            </div>
-            
+        <!-- Connector 01 -> 02 -->
+        <div class="flex-grow-1 mx-2" style="height: 2px; margin-top: 20px; background-color: var(--brand-primary); opacity: 0.65;"></div>
+        <div class="d-flex align-items-center text-muted" style="height: 42px; font-size: 0.7rem; opacity: 0.55;">
+            <i class="fa-solid fa-chevron-right"></i>
         </div>
+        <div class="flex-grow-1 mx-2" style="height: 2px; margin-top: 20px; background-color: var(--brand-secondary);"></div>
+
+        <!-- Step 02: Ecosystem Audit -->
+        <div class="flex-shrink-0 text-center">
+            <div class="d-flex align-items-center justify-content-center rounded-circle border border-2 bg-white mx-auto"
+                 style="width: 42px; height: 42px; border-color: var(--brand-secondary) !important;">
+                <i class="fa-solid fa-network-wired" style="color: var(--brand-secondary); font-size: 0.95rem;"></i>
+            </div>
+            <div class="fw-bold mt-2" style="font-size: 0.72rem; letter-spacing: 0.08em; color: var(--brand-dark);">02</div>
+        </div>
+
+        <!-- Connector 02 -> 03 -->
+        <div class="flex-grow-1 mx-2" style="height: 2px; margin-top: 20px; background-color: var(--brand-secondary);"></div>
+        <div class="d-flex align-items-center text-muted" style="height: 42px; font-size: 0.7rem; opacity: 0.55;">
+            <i class="fa-solid fa-chevron-right"></i>
+        </div>
+        <div class="flex-grow-1 mx-2" style="height: 2px; margin-top: 20px; background-color: var(--brand-dark); opacity: 0.75;"></div>
+
+        <!-- Step 03: Sprint Proposal -->
+        <div class="flex-shrink-0 text-center">
+            <div class="d-flex align-items-center justify-content-center rounded-circle border border-2 bg-white mx-auto"
+                 style="width: 42px; height: 42px; border-color: var(--brand-dark) !important;">
+                <i class="fa-regular fa-file-lines" style="color: var(--brand-dark); font-size: 0.95rem;"></i>
+            </div>
+            <div class="fw-bold mt-2" style="font-size: 0.72rem; letter-spacing: 0.08em; color: var(--brand-dark);">03</div>
+        </div>
+
     </div>
-    
-    <!-- Restrained trust micro-copy below -->
-    <div class="d-flex justify-content-between align-items-center mt-3 px-1 small text-muted" style="font-size: 0.75rem;">
-        <span><i class="fa-solid fa-shield-halved me-1 text-muted"></i> Mutual NDA available</span>
-        <span><i class="fa-solid fa-bolt me-1 text-muted"></i> Fixed-scope sprints</span>
+
+    <!-- Restrained trust micro-copy -->
+    <div class="d-flex flex-wrap justify-content-center align-items-center gap-4 mt-4 small text-muted" style="font-size: 0.8rem;">
+        <span><i class="fa-solid fa-check me-1" style="color: var(--brand-secondary);"></i> Mutual NDA available</span>
+        <span><i class="fa-solid fa-check me-1" style="color: var(--brand-secondary);"></i> Fixed-scope sprints</span>
     </div>
 </div>
 
