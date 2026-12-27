@@ -64,85 +64,81 @@
 <!-- Global Footer -->
     <footer class="site-footer border-top" style="border-color: rgba(176, 196, 222, 0.18) !important;">
         <div class="container">
-            <div class="row g-4 justify-content-between">
-                <!-- Column 1: Brand & Operational Identity -->
-                <div class="col-lg-4">
+            <div class="row g-4">
+                <!-- Column 1: Brand Identity -->
+                <div class="col-md-6 col-lg-3">
                     <a href="{{ '/' | relative_url }}" class="text-white text-decoration-none fw-bold fs-4 d-inline-block mb-3">
                         <i class="fa-solid fa-chart-line me-2" style="color: var(--brand-primary);"></i>OmniMACS
                     </a>
-                    <p class="small text-white-50 mb-4 pe-lg-4">
+                    <p class="small text-white-50 mb-3 pe-lg-2">
                         Fractional growth partner for platform startups and B2B technology providers.
                     </p>
-                    <ul class="list-unstyled small text-white-50 mb-0">
-                        <li class="mb-2 d-flex align-items-start">
-						    <i class="fa-regular fa-envelope me-2 mt-1" style="color: var(--brand-secondary);"></i>
-						    <button type="button"
-						            class="btn btn-link p-0 border-0 text-start text-decoration-none footer-link js-email-copy"
-						            data-user="hello"
-						            data-domain="omnimacs.com"
-						            title="Click to copy email address"
-						            style="font-size: inherit;">
-						        <span class="js-email-label"></span>
-						        <i class="fa-regular fa-copy ms-1 small opacity-75"></i>
-						    </button>
-						</li>
-						<li class="mb-2 d-flex align-items-start">
-						    <i class="fa-solid fa-phone me-2 mt-1" style="color: var(--brand-secondary);"></i>
-						    <button type="button"
-						            class="btn btn-link p-0 border-0 text-start text-decoration-none footer-link me-0 js-phone-copy"
-						            data-cc="+27"
-						            data-num="65 338 7468"
-						            title="Click to copy phone number"
-						            style="font-size: inherit;">
-						        <span class="js-phone-label"></span>
-						        <i class="fa-regular fa-copy ms-1 small opacity-75"></i>
-						    </button>
-						</li>
-                        <li class="mb-2 d-flex align-items-start">
-                            <i class="fa-solid fa-globe me-2 mt-1" style="color: var(--brand-secondary);"></i>
-                            <span>Global Remote Operations (EMEA, UK, US & APAC)</span>
-                        </li>
-						<li class="mb-2 d-flex align-items-start">
-                            <i class="fa-solid fa-building me-2 mt-1" style="color: var(--brand-secondary);"></i>
-                            <span>HQ: Cape Town, South Africa (SAST / UTC+2)</span>
-                        </li>
-                        <li class="d-flex align-items-start">
-                            <i class="fa-solid fa-shield-halved me-2 mt-1" style="color: var(--brand-secondary);"></i>
-                            <span>NDAs available on request</span>
-                        </li>
-                    </ul>
+                    <a href="https://www.linkedin.com/company/omnimacs" target="_blank" rel="noopener noreferrer" class="footer-link small d-inline-flex align-items-center">
+                        <i class="fa-brands fa-linkedin me-2"></i>Follow on LinkedIn
+                    </a>
                 </div>
 
-                <!-- Column 2: Pillars -->
-                <div class="col-6 col-md-4 col-lg-2">
-                    <h6 class="text-white text-uppercase small fw-semibold mb-3" style="letter-spacing: 0.06em;">Pillars</h6>
+                <!-- Column 2: Site Navigation -->
+                <div class="col-md-6 col-lg-2">
+                    <h6 class="text-white text-uppercase small fw-semibold mb-3" style="letter-spacing: 0.06em;">Explore</h6>
                     <ul class="list-unstyled small mb-0">
                         <li class="mb-2"><a href="{{ '/growth-strategy/' | relative_url }}" class="footer-link">Strategy</a></li>
                         <li class="mb-2"><a href="{{ '/growth-architecture/' | relative_url }}" class="footer-link">Architecture</a></li>
                         <li class="mb-2"><a href="{{ '/growth-engines/' | relative_url }}" class="footer-link">Growth Engines</a></li>
+                        <li><a href="{{ '/why-omnimacs/' | relative_url }}" class="footer-link">Why OmniMACS?</a></li>
                     </ul>
                 </div>
 
-                <!-- Column 3: Company -->
-                <div class="col-6 col-md-4 col-lg-2">
-                    <h6 class="text-white text-uppercase small fw-semibold mb-3" style="letter-spacing: 0.06em;">Company</h6>
-                    <ul class="list-unstyled small mb-0">
-                        <li class="mb-2"><a href="{{ '/why-omnimacs/' | relative_url }}" class="footer-link">Why OmniMACS?</a></li>
-                        <li class="mb-2">
-                            <a href="https://www.linkedin.com/company/omnimacs" target="_blank" rel="noopener noreferrer" class="footer-link">
-                                <i class="fa-brands fa-linkedin me-1"></i>LinkedIn
-                            </a>
+                <!-- Column 3: Cape Town Office & Direct Contact -->
+                <div class="col-md-6 col-lg-4">
+                    <h6 class="text-white text-uppercase small fw-semibold mb-3" style="letter-spacing: 0.06em;">Cape Town Office</h6>
+                    <ul class="list-unstyled small text-white-50 mb-0">
+                        <li class="mb-2 d-flex align-items-start">
+                            <i class="fa-regular fa-envelope fa-fw me-2 mt-1" style="color: var(--brand-secondary);"></i>
+                            <button type="button"
+                                    class="btn btn-link p-0 border-0 text-start text-decoration-none footer-link js-email-copy"
+                                    data-user="hello"
+                                    data-domain="omnimacs.com"
+                                    title="Click to copy email address"
+                                    style="font-size: inherit;">
+                                <span class="js-email-label"></span>
+                                <i class="fa-regular fa-copy ms-1 small opacity-75"></i>
+                            </button>
+                        </li>
+                        <li class="mb-2 d-flex align-items-start">
+                            <i class="fa-solid fa-phone fa-fw me-2 mt-1" style="color: var(--brand-secondary);"></i>
+                            <button type="button"
+                                    class="btn btn-link p-0 border-0 text-start text-decoration-none footer-link js-phone-copy"
+                                    data-cc="+27"
+                                    data-num="65 338 7468"
+                                    title="Click to copy phone number"
+                                    style="font-size: inherit;">
+                                <span class="js-phone-label"></span>
+                                <i class="fa-regular fa-copy ms-1 small opacity-75"></i>
+                            </button>
+                        </li>
+                        <li class="mb-2 d-flex align-items-start">
+                            <i class="fa-solid fa-building fa-fw me-2 mt-1" style="color: var(--brand-secondary);"></i>
+                            <span>Cape Town, South Africa (SAST / UTC+2)</span>
+                        </li>
+                        <li class="d-flex align-items-start">
+                            <i class="fa-solid fa-globe fa-fw me-2 mt-1" style="color: var(--brand-secondary);"></i>
+                            <span>Global Remote (EMEA, UK, US &amp; APAC)</span>
                         </li>
                     </ul>
                 </div>
 
-                <!-- Column 4: Next Step -->
-                <div class="col-md-4 col-lg-3">
+                <!-- Column 4: Next Step & Governance -->
+                <div class="col-md-6 col-lg-3">
                     <h6 class="text-white text-uppercase small fw-semibold mb-3" style="letter-spacing: 0.06em;">Next Step</h6>
                     <p class="small text-white-50 mb-3">
                         Scope a targeted sprint with zero retainer bloat.
                     </p>
-                    <a href="{{ '/get-proposal/' | relative_url }}" class="btn btn-brand-primary btn-sm px-3 py-2">Get Custom Proposal</a>
+                    <a href="{{ '/get-proposal/' | relative_url }}" class="btn btn-brand-primary btn-sm px-3 py-2 mb-3">Get Custom Proposal</a>
+                    <div class="small text-white-50 d-flex align-items-center">
+                        <i class="fa-solid fa-shield-halved me-2" style="color: var(--brand-secondary);"></i>
+                        <span>NDAs available on request</span>
+                    </div>
                 </div>
             </div>
 
