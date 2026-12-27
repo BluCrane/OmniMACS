@@ -85,7 +85,15 @@ Please note that blocking strictly necessary cookies or third-party form scripts
 We may update this Cookie Policy whenever we add, remove, or modify analytics, form, or consent tools. Please check the "Last updated" date at the top of this page for the latest version.
 
 ### 8. Contact
-If you have questions about how we use cookies or handle enquiry data, please review our [Privacy Policy]({{ '/privacy-policy/' | relative_url }}) or contact us at <a href="{{ '/get-proposal/' | relative_url }}" class="js-email" data-user="hello" data-domain="omnimacs.com">hello@omnimacs.com</a>.
+If you have questions about how we use cookies or handle enquiry data, please review our [Privacy Policy]({{ '/privacy-policy/' | relative_url }}) or contact us at <button type="button"
+            class="btn btn-link p-0 border-0 text-start text-decoration-none footer-link me-0 js-email-copy"
+            data-user="hello"
+            data-domain="omnimacs.com"
+            title="Click to copy email address"
+            style="font-size: inherit;">
+        <span class="js-email-label"></span>
+        <i class="fa-regular fa-copy ms-1 small opacity-75"></i>
+    </button>
 
 </div>
 </div>
