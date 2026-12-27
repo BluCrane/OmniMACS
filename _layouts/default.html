@@ -61,25 +61,79 @@
         {{ content }}
     </main>
 
-    <!-- Global Footer -->
-    <footer class="site-footer">
+<!-- Global Footer -->
+    <footer class="site-footer border-top" style="border-color: rgba(176, 196, 222, 0.18) !important;">
         <div class="container">
-            <div class="row align-items-center">
-                <div class="col-md-4 mb-3 mb-md-0 text-center text-md-start">
-                    <a href="#" class="text-white text-decoration-none fw-bold fs-4"><i class="fa-solid fa-chart-line me-2" style="color: var(--brand-primary);"></i>OmniMACS</a>
+            <div class="row g-4 justify-content-between">
+                <!-- Column 1: Brand & Operational Identity -->
+                <div class="col-lg-4">
+                    <a href="{{ '/' | relative_url }}" class="text-white text-decoration-none fw-bold fs-4 d-inline-block mb-3">
+                        <i class="fa-solid fa-chart-line me-2" style="color: var(--brand-primary);"></i>OmniMACS
+                    </a>
+                    <p class="small text-white-50 mb-4 pe-lg-4">
+                        Fractional growth architecture for platform startups and B2B technology providers.
+                    </p>
+                    <ul class="list-unstyled small text-white-50 mb-0">
+                        <li class="mb-2 d-flex align-items-start">
+                            <i class="fa-regular fa-envelope me-2 mt-1" style="color: var(--brand-secondary);"></i>
+                            <a href="mailto:hello@omnimacs.com" class="footer-link me-0">hello@omnimacs.com</a>
+                        </li>
+                        <li class="mb-2 d-flex align-items-start">
+                            <i class="fa-solid fa-globe me-2 mt-1" style="color: var(--brand-secondary);"></i>
+                            <span>Global Remote Operations — SAST / UTC+2<br>(EMEA, UK, US &amp; APAC)</span>
+                        </li>
+                        <li class="d-flex align-items-start">
+                            <i class="fa-solid fa-shield-halved me-2 mt-1" style="color: var(--brand-secondary);"></i>
+                            <span>NDAs available on request</span>
+                        </li>
+                    </ul>
                 </div>
-                <div class="col-md-8 text-center text-md-end">
-                    <a href="{{ '/growth-strategy/' | relative_url }}" class="footer-link">Strategy</a>
-                    <a href="{{ '/growth-architecture/' | relative_url }}" class="footer-link">Architecture</a>
-                    <a href="{{ '/growth-engines/' | relative_url }}" class="footer-link">Growth Engines</a>
-					<a href="{{ '/why-omnimacs/' | relative_url }}" class="footer-link">Why OmniMACS?</a>
-                    <a href="{{ '/privacy-policy/' | relative_url }}" class="footer-link">Privacy Policy</a>
-                    <a href="https://www.linkedin.com/company/omnimacs" class="footer-link"><i class="fa-brands fa-linkedin fs-5 align-middle"></i> LinkedIn</a>
+
+                <!-- Column 2: Pillars -->
+                <div class="col-6 col-md-4 col-lg-2">
+                    <h6 class="text-white text-uppercase small fw-semibold mb-3" style="letter-spacing: 0.06em;">Pillars</h6>
+                    <ul class="list-unstyled small mb-0">
+                        <li class="mb-2"><a href="{{ '/growth-strategy/' | relative_url }}" class="footer-link me-0">Strategy</a></li>
+                        <li class="mb-2"><a href="{{ '/growth-architecture/' | relative_url }}" class="footer-link me-0">Architecture</a></li>
+                        <li class="mb-2"><a href="{{ '/growth-engines/' | relative_url }}" class="footer-link me-0">Growth Engines</a></li>
+                    </ul>
+                </div>
+
+                <!-- Column 3: Company -->
+                <div class="col-6 col-md-4 col-lg-2">
+                    <h6 class="text-white text-uppercase small fw-semibold mb-3" style="letter-spacing: 0.06em;">Company</h6>
+                    <ul class="list-unstyled small mb-0">
+                        <li class="mb-2"><a href="{{ '/why-omnimacs/' | relative_url }}" class="footer-link me-0">Why OmniMACS?</a></li>
+                        <li class="mb-2">
+                            <a href="https://www.linkedin.com/company/omnimacs" target="_blank" rel="noopener noreferrer" class="footer-link me-0">
+                                <i class="fa-brands fa-linkedin me-1"></i>LinkedIn
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Column 4: Next Step -->
+                <div class="col-md-4 col-lg-3">
+                    <h6 class="text-white text-uppercase small fw-semibold mb-3" style="letter-spacing: 0.06em;">Next Step</h6>
+                    <p class="small text-white-50 mb-3">
+                        Scope a targeted sprint with zero retainer bloat.
+                    </p>
+                    <a href="{{ '/get-proposal/' | relative_url }}" class="btn btn-brand-primary btn-sm px-3 py-2">Get Custom Proposal</a>
                 </div>
             </div>
-            <hr style="border-color: #4a5568; margin: 2rem 0;">
-            <div class="text-center small" style="color: #4c5d6f;">
-               © {{ 'now' | date: "%Y" }} OmniMACS. All rights reserved.
+
+            <hr style="border-color: rgba(176, 196, 222, 0.2); margin: 2.5rem 0 1.5rem;">
+
+            <!-- Bottom Legal & Governance Bar -->
+            <div class="d-flex flex-column flex-md-row justify-content-between align-items-center gap-2 small text-white-50">
+                <div>
+                    © {{ 'now' | date: "%Y" }} OmniMACS. All rights reserved.
+                </div>
+                <div class="d-flex flex-wrap justify-content-center gap-3">
+                    <a href="{{ '/privacy-policy/' | relative_url }}" class="footer-link me-0">Privacy Policy</a>
+                    <a href="{{ '/terms-of-service/' | relative_url }}" class="footer-link me-0">Terms of Service</a>
+                    <a href="{{ '/cookie-policy/' | relative_url }}" class="footer-link me-0">Cookie Policy</a>
+                </div>
             </div>
         </div>
     </footer>
