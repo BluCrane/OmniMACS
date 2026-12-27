@@ -66,24 +66,91 @@ permalink: /get-proposal/
 </div>
 </div>
 
-<hr class="my-5" style="border-color: #dcdcdc;">
+<!-- Abstract CSS Progression Visual -->
+<div class="mt-4 pt-2">
+    <div class="position-relative py-4 px-3 rounded-3" style="background: #f8fafc; border: 1px dashed #cbd5e1; overflow: hidden;">
+        
+        <!-- Subtle architectural grid pattern -->
+        <div class="position-absolute top-0 start-0 w-100 h-100 opacity-25" style="
+            background-image: radial-gradient(#2c3e50 1px, transparent 1px);
+            background-size: 16px 16px;
+            pointer-events: none;
+            z-index: 1;">
+        </div>
+        
+        <div class="d-flex align-items-center justify-content-between position-relative px-2 px-md-3" style="z-index: 2;">
+            
+            <!-- Background connector line -->
+            <div class="position-absolute start-0 end-0 top-50 translate-middle-y mx-4" style="
+                height: 2px; 
+                border-top: 2px dashed #cbd5e1; 
+                z-index: 1;">
+            </div>
+            
+            <!-- Progress Fill (Active 01 -> 02 -> 03 flow) -->
+            <div class="position-absolute start-0 top-50 translate-middle-y mx-4" style="
+                height: 2px; 
+                background: linear-gradient(90deg, var(--brand-primary) 0%, var(--brand-secondary) 50%, #cbd5e1 100%); 
+                width: calc(100% - 3rem); 
+                z-index: 2;">
+            </div>
 
-<h5 class="fw-bold mb-3">Direct Contact</h5>
-<ul class="list-unstyled text-muted">
-  <li class="mb-2"><i class="fa-solid fa-envelope text-primary me-2" style="color: var(--brand-primary)"></i>
-    <button type="button"
-            class="btn btn-link p-0 border-0 text-start text-decoration-none footer-link me-0 js-email-copy"
-            data-user="hello"
-            data-domain="omnimacs.com"
-            title="Click to copy email address"
-            style="font-size: inherit;">
-        <span class="js-email-label"></span>
-        <i class="fa-regular fa-copy ms-1 small opacity-75"></i>
-    </button>
-  </li>
-  <li class="mb-2"><i class="fa-solid fa-phone text-primary me-2" style="color: var(--brand-primary)"></i> +27 65 338 7468</li>
-  <li><i class="fa-solid fa-location-dot text-primary me-2" style="color: var(--brand-primary)"></i> Cape Town-based, Global Focus</li>
-</ul>
+            <!-- Step 1: Discovery Call -->
+            <div class="text-center position-relative" style="z-index: 3;">
+                <div class="d-flex align-items-center justify-content-center rounded-circle border border-2 shadow-sm" style="
+                    width: 42px; 
+                    height: 42px; 
+                    background: #ffffff; 
+                    border-color: var(--brand-primary) !important;">
+                    <i class="fa-solid fa-phone-volume" style="color: var(--brand-primary); font-size: 0.95rem;"></i>
+                </div>
+                <div class="fw-bold mt-2 text-uppercase" style="font-size: 0.7rem; letter-spacing: 0.1em; color: var(--brand-dark);">01</div>
+            </div>
+
+            <!-- Chevron 1 -->
+            <div class="text-muted d-none d-sm-block" style="z-index: 3; font-size: 0.75rem; opacity: 0.4;">
+                <i class="fa-solid fa-chevron-right"></i>
+            </div>
+
+            <!-- Step 2: Ecosystem Audit -->
+            <div class="text-center position-relative" style="z-index: 3;">
+                <div class="d-flex align-items-center justify-content-center rounded-circle border border-2 shadow-sm" style="
+                    width: 42px; 
+                    height: 42px; 
+                    background: #ffffff; 
+                    border-color: var(--brand-secondary) !important;">
+                    <i class="fa-solid fa-network-wired" style="color: var(--brand-secondary); font-size: 0.95rem;"></i>
+                </div>
+                <div class="fw-bold mt-2 text-uppercase" style="font-size: 0.7rem; letter-spacing: 0.1em; color: var(--brand-dark);">02</div>
+            </div>
+
+            <!-- Chevron 2 -->
+            <div class="text-muted d-none d-sm-block" style="z-index: 3; font-size: 0.75rem; opacity: 0.4;">
+                <i class="fa-solid fa-chevron-right"></i>
+            </div>
+
+            <!-- Step 3: Sprint Proposal -->
+            <div class="text-center position-relative" style="z-index: 3;">
+                <div class="d-flex align-items-center justify-content-center rounded-circle border border-2 shadow-sm" style="
+                    width: 42px; 
+                    height: 42px; 
+                    background: #ffffff; 
+                    border-color: var(--brand-dark) !important;">
+                    <i class="fa-solid fa-file-contract" style="color: var(--brand-dark); font-size: 0.95rem;"></i>
+                </div>
+                <div class="fw-bold mt-2 text-uppercase" style="font-size: 0.7rem; letter-spacing: 0.1em; color: var(--brand-dark);">03</div>
+            </div>
+            
+        </div>
+    </div>
+    
+    <!-- Restrained trust micro-copy below -->
+    <div class="d-flex justify-content-between align-items-center mt-3 px-1 small text-muted" style="font-size: 0.75rem;">
+        <span><i class="fa-solid fa-shield-halved me-1 text-muted"></i> Mutual NDA available</span>
+        <span><i class="fa-solid fa-bolt me-1 text-muted"></i> Fixed-scope sprints</span>
+    </div>
+</div>
+
 </div>
 </div>
 
