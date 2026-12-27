@@ -70,9 +70,19 @@ permalink: /get-proposal/
 
 <h5 class="fw-bold mb-3">Direct Contact</h5>
 <ul class="list-unstyled text-muted">
-<li class="mb-2"><i class="fa-solid fa-envelope text-primary me-2" style="color: var(--brand-primary)"></i> hello@omnimacs.com</li>
+  <li class="mb-2"><i class="fa-solid fa-envelope text-primary me-2" style="color: var(--brand-primary)"></i>
+    <button type="button"
+            class="btn btn-link p-0 border-0 text-start text-decoration-none footer-link me-0 js-email-copy"
+            data-user="hello"
+            data-domain="omnimacs.com"
+            title="Click to copy email address"
+            style="font-size: inherit;">
+        <span class="js-email-label"></span>
+        <i class="fa-regular fa-copy ms-1 small opacity-75"></i>
+    </button>
+  </li>
   <li class="mb-2"><i class="fa-solid fa-phone text-primary me-2" style="color: var(--brand-primary)"></i> +27 65 338 7468</li>
-<li><i class="fa-solid fa-location-dot text-primary me-2" style="color: var(--brand-primary)"></i> Cape Town-based, Global Focus</li>
+  <li><i class="fa-solid fa-location-dot text-primary me-2" style="color: var(--brand-primary)"></i> Cape Town-based, Global Focus</li>
 </ul>
 </div>
 </div>
