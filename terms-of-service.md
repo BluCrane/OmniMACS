@@ -62,7 +62,15 @@ We may update these Terms periodically to reflect changes in our operations, tec
 These Terms are governed by and construed in accordance with the laws of the Republic of South Africa, without regard to conflict-of-law principles, subject to any mandatory consumer or data-protection rights applicable in your jurisdiction.
 
 ### 10. Contact
-For questions regarding these Terms or to request a mutual NDA, please contact us via our [Custom Proposal]({{ '/get-proposal/' | relative_url }}) page or email <a href="{{ '/get-proposal/' | relative_url }}" class="js-email" data-user="hello" data-domain="omnimacs.com">hello@omnimacs.com</a>.
+For questions regarding these Terms or to request a mutual NDA, please contact us via our [Custom Proposal]({{ '/get-proposal/' | relative_url }}) page or email <button type="button"
+            class="btn btn-link p-0 border-0 text-start text-decoration-none footer-link me-0 js-email-copy"
+            data-user="hello"
+            data-domain="omnimacs.com"
+            title="Click to copy email address"
+            style="font-size: inherit;">
+        <span class="js-email-label"></span>
+        <i class="fa-regular fa-copy ms-1 small opacity-75"></i>
+    </button>
 
 </div>
 </div>
