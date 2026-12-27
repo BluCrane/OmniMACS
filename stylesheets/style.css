@@ -264,7 +264,6 @@
         .footer-link {
             color: var(--brand-secondary);
             text-decoration: none;
-            margin-right: 15px;
             transition: color 0.3s;
         }
         .footer-link:hover {
