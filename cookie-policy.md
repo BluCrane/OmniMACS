@@ -69,7 +69,7 @@ Our proposal enquiry form on the [Custom Proposal]({{ '/get-proposal/' | relativ
 We use **Google Tag Manager (GTM)** to deploy and manage website scripts efficiently. GTM itself does not set cookies or collect personally identifiable information, though it may trigger analytics or consent-managed tags configured within our container.
 
 ### 5. Third-Party Infrastructure & CDNs
-To deliver fast, reliable page rendering, this site loads static assets (such as stylesheets, fonts, and icons) from trusted third-party Content Delivery Networks (CDNs), including Google Fonts, jsDelivr, and Cloudflare cdnjs. These providers process standard technical request metadata (such as IP address and browser user-agent) to serve files securely and do not set advertising cookies on our behalf.
+To deliver fast, reliable page rendering, this site loads static assets (such as stylesheets, fonts, and icons) from trusted third-party Content Delivery Networks (CDNs), including Google Fonts, and Cloudflare cdnjs. These providers process standard technical request metadata (such as IP address and browser user-agent) to serve files securely and do not set advertising cookies on our behalf.
 
 ### 6. Managing Your Cookie Preferences
 You can control, restrict, or delete cookies at any time through your browser settings:
