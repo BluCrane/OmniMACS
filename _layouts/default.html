@@ -189,10 +189,10 @@
         navigator.clipboard.writeText(addr).then(() => {
 			// Push copy event to GTM
 		      window.dataLayer = window.dataLayer || [];
-		      window.dataLayer.push({
-		        event: 'contact_copy',
-		        contact_method: 'phone'
-		      });
+			  window.dataLayer.push({
+			    event: 'contact_copy',
+			    contact_method: 'email'
+			  });
 			
           label.textContent = 'Copied!';
           icon.classList.replace('fa-copy', 'fa-check');
