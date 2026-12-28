@@ -187,6 +187,13 @@
 
       btn.addEventListener('click', () => {
         navigator.clipboard.writeText(addr).then(() => {
+			// Push copy event to GTM
+		      window.dataLayer = window.dataLayer || [];
+		      window.dataLayer.push({
+		        event: 'contact_copy',
+		        contact_method: 'phone'
+		      });
+			
           label.textContent = 'Copied!';
           icon.classList.replace('fa-copy', 'fa-check');
           setTimeout(() => {
@@ -206,7 +213,14 @@
 	
 	  btn.addEventListener('click', () => {
 	    navigator.clipboard.writeText(phone).then(() => {
-	      label.textContent = 'Copied!';
+		// Push copy event to GTM
+		      window.dataLayer = window.dataLayer || [];
+		      window.dataLayer.push({
+		        event: 'contact_copy',
+		        contact_method: 'phone'
+		      });
+			
+		  label.textContent = 'Copied!';
 	      icon.classList.replace('fa-copy', 'fa-check');
 	      setTimeout(() => {
 	        label.textContent = phone;
