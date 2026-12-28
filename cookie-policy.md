@@ -53,7 +53,7 @@ OmniMACS runs a lightweight static website with minimal tracking. Depending on t
 </tr>
 <tr>
 <td><strong>Tag Management &amp; Analytics</strong></td>
-<td>Google Tag Manager (<code>GTM-PSFT9DGP</code>) &amp; configured analytics tags</td>
+<td>Google Tag Manager &amp; configured analytics tags</td>
 <td><code>_ga</code>, <code>_ga_*</code> (when analytics is active)</td>
 <td>Manages site scripts centrally and measures aggregate page traffic, referral sources, and conversion performance so we can improve site usability.</td>
 <td>Up to 13–24 months (if active)</td>
