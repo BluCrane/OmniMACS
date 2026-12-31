@@ -7,6 +7,13 @@
             --brand-offwhite: #f8f9fa;
         }
 
+/* Smooth scrolling for in-page anchors (respects reduced motion) */
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
         body {
             font-family: 'Inter', sans-serif;
             color: var(--brand-dark);
@@ -200,48 +207,196 @@
             font-size: 1.2rem;
         }
 
-        /* Problem Section */
-        .problem-section {
-            background-color: var(--brand-dark);
-            color: var(--brand-light);
-            padding: 6rem 0;
-        }
-        .problem-card {
-            background-color: var(--brand-light);
-            color: var(--brand-dark);
-            border: none;
-            border-radius: 0.5rem;
-            height: 100%;
-            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
-        }
-        .problem-card-icon {
-            font-size: 2.5rem;
-            color: var(--brand-primary);
-            margin-bottom: 1rem;
-        }
+/* =========================================
+   Problem & Positioning Section
+   ========================================= */
+.problem-section {
+  background-color: var(--brand-light);
+  padding: 5rem 0;
+}
 
-        /* Pillars Section */
-        .pillars-section {
-            background-color: var(--brand-offwhite);
-            padding: 6rem 0;
-        }
-        .pillar-card {
-            border: 2px solid var(--brand-secondary);
-            border-radius: 0.5rem;
-            height: 100%;
-            transition: transform 0.3s ease, box-shadow 0.3s ease;
-            background-color: var(--brand-light);
-        }
-        .pillar-card:hover {
-            transform: translateY(-5px);
-            box-shadow: 0 10px 15px rgba(0,0,0,0.05);
-        }
-        .pillar-icon {
-            font-size: 2.5rem;
-            color: var(--brand-dark);
-            margin-bottom: 1rem;
-        }
+.problem-card {
+  border-radius: 12px;
+  padding: 2rem;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
 
+.problem-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: flex-start;
+  height: 2.5rem;
+  font-size: 2rem;
+  margin-bottom: 1.25rem;
+}
+
+.problem-card-title {
+  font-size: 1.35rem;
+  font-weight: 700;
+  margin-bottom: 0.75rem;
+}
+
+.problem-card-text {
+  font-size: 0.975rem;
+  line-height: 1.65;
+}
+
+/* Cards 1 & 2: Muted Trap Cards */
+.problem-card--muted {
+  background-color: var(--brand-offwhite);
+  border: 1px solid #e2e8f0;
+}
+
+.problem-card--muted .problem-icon {
+  color: #64748b;
+}
+
+.problem-card--muted .problem-card-title {
+  color: var(--brand-dark);
+}
+
+.problem-card--muted .problem-card-text {
+  color: #52606d;
+}
+
+/* Card 3: Elevated "The OmniMACS Way" Card */
+.problem-card--featured {
+  background-color: var(--brand-dark);
+  border: 1px solid var(--brand-dark);
+  border-top: 4px solid var(--brand-primary);
+  box-shadow: 0 16px 36px rgba(44, 62, 80, 0.18);
+  color: var(--brand-light);
+}
+
+.problem-card--featured .problem-icon {
+  color: var(--brand-primary);
+}
+
+.problem-card--featured .problem-card-title {
+  color: var(--brand-light);
+}
+
+.problem-card--featured .problem-card-text {
+  color: rgba(255, 255, 255, 0.86);
+  margin-bottom: 0;
+}
+
+.problem-card-divider {
+  border: 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.14);
+  margin: 1rem 0;
+  opacity: 1;
+}
+
+.problem-checklist {
+  margin-bottom: 1.5rem;
+}
+
+.problem-checklist li {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  color: var(--brand-light);
+  font-size: 0.95rem;
+  font-weight: 500;
+  margin-bottom: 0.55rem;
+}
+
+.problem-checklist li:last-child {
+  margin-bottom: 0;
+}
+
+.problem-checklist i {
+  color: var(--brand-primary);
+  font-size: 0.85rem;
+  flex-shrink: 0;
+}
+
+.problem-card-link {
+  display: inline-flex;
+  align-items: center;
+  align-self: flex-start;
+  color: var(--brand-primary);
+  font-weight: 600;
+  font-size: 0.975rem;
+  text-decoration: none;
+  padding-top: 0.25rem;
+  transition: color 0.2s ease;
+}
+
+.problem-card-link i {
+  font-size: 0.85rem;
+  transition: transform 0.2s ease;
+}
+
+.problem-card-link:hover,
+.problem-card-link:focus-visible {
+  color: #ffb899;
+}
+
+.problem-card-link:hover i,
+.problem-card-link:focus-visible i {
+  transform: translateY(3px);
+}
+
+/* =========================================
+   Three Pillars Section (Dark Slate Bridge)
+   ========================================= */
+.pillars-section {
+  background-color: var(--brand-dark);
+  color: var(--brand-light);
+  padding: 5.5rem 0;
+  scroll-margin-top: 76px; /* Prevents sticky navbar from covering the heading */
+}
+
+.pillars-section .section-title {
+  color: var(--brand-light);
+}
+
+.pillars-section .section-subtitle {
+  color: rgba(255, 255, 255, 0.78);
+}
+
+.pillar-card {
+  background-color: var(--brand-light);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-top: 4px solid transparent;
+  border-radius: 12px;
+  padding: 2.25rem 2rem;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.16);
+  transition: transform 0.25s ease, box-shadow 0.25s ease, border-top-color 0.25s ease;
+}
+
+.pillar-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.24);
+  border-top-color: var(--brand-primary);
+}
+
+.pillar-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 3.25rem;
+  height: 3.25rem;
+  font-size: 2rem;
+  color: var(--brand-dark);
+  margin-bottom: 1.25rem;
+}
+
+.pillar-card-title {
+  color: var(--brand-dark);
+  font-size: 1.35rem;
+  font-weight: 700;
+  margin-bottom: 0.85rem;
+}
+
+.pillar-card-text {
+  color: #52606d;
+  font-size: 0.975rem;
+  line-height: 1.65;
+  margin-bottom: 1.75rem;
+}
         /* Operator Section */
         .operator-section {
             background-color: var(--brand-bg-light);
