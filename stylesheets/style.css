@@ -263,7 +263,6 @@
 .problem-card--featured {
   background-color: var(--brand-dark);
   border: 1px solid var(--brand-dark);
-  border-top: 4px solid var(--brand-primary);
   box-shadow: 0 16px 36px rgba(44, 62, 80, 0.18);
   color: var(--brand-light);
 }
