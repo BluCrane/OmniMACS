@@ -30,6 +30,10 @@
             color: var(--brand-primary) !important;
         }
 
+        .text-brand-secondary {
+            color: var(--brand-secondary) !important;
+        }
+
         /* Buttons */
         .btn-brand-primary {
             background-color: var(--brand-primary);
