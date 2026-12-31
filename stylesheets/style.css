@@ -349,14 +349,6 @@
   scroll-margin-top: 76px; /* Prevents sticky navbar from covering the heading */
 }
 
-.pillars-section .section-title {
-  color: var(--brand-light);
-}
-
-.pillars-section .section-subtitle {
-  color: rgba(255, 255, 255, 0.78);
-}
-
 .pillar-card {
   background-color: var(--brand-light);
   border: 1px solid rgba(255, 255, 255, 0.08);
