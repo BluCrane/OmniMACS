@@ -25,6 +25,11 @@
             font-weight: 700;
         }
 
+        /* Brand Text Utilities */
+        .text-brand-primary {
+            color: var(--brand-primary) !important;
+        }
+
         /* Buttons */
         .btn-brand-primary {
             background-color: var(--brand-primary);
