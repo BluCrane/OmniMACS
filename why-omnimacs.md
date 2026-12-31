@@ -104,7 +104,7 @@ permalink: /why-omnimacs/
 <section id="track-record" class="pillars-section">
     <div class="container">
         <div class="text-center mb-5 mx-auto" style="max-width: 760px;">
-            <h2 class="display-6 fw-bold mb-3">Proven Commercial Outcomes</h2>
+            <h2 class="display-6 fw-bold text-brand-primary mb-3">Proven Commercial Outcomes</h2>
             <p class="lead text-white opacity-75 mb-0">
                 A track record built in the trenches of high-growth startups, multivendor marketplaces, and global commercial operations.
             </p>
